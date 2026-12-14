@@ -26,7 +26,7 @@ It correlates suspicious IIS request timestamps with selected host events and pr
 ## Requirements
 
 - Windows 10/11 or Windows Server (the script includes compatibility checks for Windows Server 2012 R2, 2016, 2019, 2022 and 2025).
-- Windows PowerShell 3.0 or later.
+- Windows PowerShell 3.0.
 - 64-bit PowerShell on 64-bit Windows.
 - An elevated PowerShell session (**Run as Administrator**).
 - Read access to the relevant IIS directories and Windows event logs.
