@@ -1,7 +1,7 @@
 ﻿#requires -Version 3.0
 <#
 .SYNOPSIS
-    NemesIIS (CVE-2026-142748) local, read-only exposure assessment and compromise triage script. Version 3.1
+    NemesIIS (CVE-2026-142748) local, read-only exposure assessment and compromise triage script. Version 3.0
 .DESCRIPTION
     Part A - Exposure: IIS, classic ASP.NET, .NET Framework version, expected KB, and reboot status.
     Part B - Compromise: IIS W3C logs, known file/directory artifacts, SHA-256 IOCs, potential web shells,
