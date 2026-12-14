@@ -1,0 +1,12 @@
+# PowerShell and editor artifacts
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local triage output (may contain sensitive host data)
+NemesIIS-*.json
+*.evtx
