@@ -2,8 +2,6 @@
 
 A PowerShell-based host assessment script for investigating potential exposure to **CVE-2026-142748 (NemesIIS)** and looking for related post-exploitation indicators on Windows systems running IIS.
 
-The script combines two complementary checks. Version 3.1 includes English-only console messages, a corrected 4688 audit-policy message, and explicit detection of `vbc.exe` when launched directly by `w3wp.exe`.
-
 - **Exposure assessment:** identifies IIS and classic ASP.NET indicators, reads the Windows and .NET Framework inventory, checks the expected update mapping, and reviews reboot status.
 - **Compromise triage:** reviews IIS W3C logs, selected filesystem locations, known SHA-256 indicators, Windows Security/System events, Sysmon process-creation telemetry (when available), and Microsoft Defender detections and exclusions.
 
